@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dog Breed Explorer</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#FFF7E6;
+margin:0;
+text-align:center;
+color:#333;
+}
+
+header{
+background:#FADADD;
+padding:25px;
+}
+
+h1{
+margin:0;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav button{
+background:#D6ECFF;
+border:none;
+padding:12px 18px;
+margin:6px;
+border-radius:12px;
+cursor:pointer;
+font-size:16px;
+}
+
+nav button:hover{
+background:#C3E3FF;
+}
+
+section{
+display:none;
+padding:30px;
+}
+
+.active{
+display:block;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+padding:20px;
+}
+
+.card{
+background:white;
+border-radius:16px;
+padding:18px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin-top:10px;
+}
+
+</style>
+
+<script>
+function showTab(id){
+let sections=document.querySelectorAll("section");
+sections.forEach(s=>s.style.display="none");
+document.getElementById(id).style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>🐶 Dog Breed Explorer</h1>
+<p>Learn about dog breeds, their history, traits, care needs, and fun facts.</p>
+
+<nav>
+<button onclick="showTab('home')">Home</button>
+<button onclick="showTab('breeds')">Dog Breeds</button>
+</nav>
+</header>
+
+
+<section id="home" class="active">
+
+<h2>Welcome</h2>
+
+<p>
+Dogs have lived alongside humans for thousands of years. Different breeds were developed
+for specific jobs like hunting, herding animals, guarding homes, or simply providing companionship.
+This website explores several popular dog breeds and explains their history, personality,
+care needs, and interesting facts.
+</p>
+
+</section>
+
+
+<section id="breeds">
+
+<h2>Dog Breed Profiles</h2>
+
+<div class="grid">
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Cocker_Spaniel.jpg">
+<h3>Cocker Spaniel</h3>
+<p><b>Historical Context:</b> The Cocker Spaniel originated in England in the 1800s and was bred to hunt woodcock birds. Their name comes from this hunting role.</p>
+<p><b>Traits:</b> Friendly, playful, affectionate, gentle.</p>
+<p><b>Care:</b> Needs regular brushing because of its long coat. Ears should be cleaned often to prevent infections.</p>
+<p><b>Fun Fact:</b> The breed became famous from the Disney movie <i>Lady and the Tramp</i>.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Pug_600.jpg">
+<h3>Pug</h3>
+<p><b>Historical Context:</b> Pugs originated in ancient China over 2,000 years ago and were companion dogs for Chinese emperors.</p>
+<p><b>Traits:</b> Loving, playful, charming, loyal.</p>
+<p><b>Care:</b> Facial wrinkles must be cleaned regularly. Pugs also need moderate exercise but can overheat easily.</p>
+<p><b>Fun Fact:</b> Pugs later became popular among European royalty.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Golden_Retriever_Carlos_%2810581910556%29.jpg">
+<h3>Golden Retriever</h3>
+<p><b>Historical Context:</b> Developed in Scotland in the 1800s by Lord Tweedmouth to retrieve birds during hunting.</p>
+<p><b>Traits:</b> Loyal, intelligent, gentle, friendly.</p>
+<p><b>Care:</b> Requires daily exercise and regular brushing because they shed.</p>
+<p><b>Fun Fact:</b> Often used as guide dogs and therapy dogs.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/French_Bulldog_portrait.jpg">
+<h3>French Bulldog</h3>
+<p><b>Historical Context:</b> French Bulldogs were first bred in England as miniature bulldogs and later became popular in France during the Industrial Revolution.</p>
+<p><b>Traits:</b> Friendly, playful, adaptable.</p>
+<p><b>Care:</b> Short coat requires minimal grooming but they should avoid hot weather.</p>
+<p><b>Fun Fact:</b> Known for their unique bat-like ears.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Taka_Shiba.jpg">
+<h3>Shiba Inu</h3>
+<p><b>Historical Context:</b> One of Japan’s oldest dog breeds, originally used for hunting birds and small animals in mountainous regions.</p>
+<p><b>Traits:</b> Independent, alert, loyal.</p>
+<p><b>Care:</b> Needs exercise and regular brushing.</p>
+<p><b>Fun Fact:</b> Famous online because of the Doge meme.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Border_Collie_600.jpg">
+<h3>Border Collie</h3>
+<p><b>Historical Context:</b> Developed on the border between England and Scotland to herd sheep and livestock.</p>
+<p><b>Traits:</b> Extremely intelligent, energetic, hardworking.</p>
+<p><b>Care:</b> Requires lots of exercise and mental stimulation.</p>
+<p><b>Fun Fact:</b> Often considered the smartest dog breed.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/26/YellowLabradorLooking_new.jpg">
+<h3>Labrador Retriever</h3>
+<p><b>Historical Context:</b> Originated in Newfoundland, Canada, where fishermen used them to retrieve fishing nets and fish.</p>
+<p><b>Traits:</b> Friendly, outgoing, loyal.</p>
+<p><b>Care:</b> Needs regular exercise and brushing.</p>
+<p><b>Fun Fact:</b> One of the most popular dog breeds in the world.</p>
+</div>
+
+
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/German_Shepherd_-_DSC_0346_%2810096362833%29.jpg">
+<h3>German Shepherd</h3>
+<p><b>Historical Context:</b> Developed in Germany in the late 1800s by Max von Stephanitz to herd sheep.</p>
+<p><b>Traits:</b> Loyal, protective, intelligent.</p>
+<p><b>Care:</b> Needs training, exercise, and regular brushing.</p>
+<p><b>Fun Fact:</b> Widely used as police and military dogs.</p>
+</div>
+
+
+</div>
+
+</section>
+
+</body>
+</html>
